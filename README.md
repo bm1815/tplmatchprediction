@@ -67,7 +67,3 @@ Match results for 2021-22 to 2025-26 were collected from public league results a
 - Tune the draw threshold on one season and test it on another.
 - Automate data collection so results don't need to be entered by hand.
 - Add a database in place of CSV and JSON files.
-
-## Licence
-
-Add a licence here if you want others to reuse the code, for example MIT.
